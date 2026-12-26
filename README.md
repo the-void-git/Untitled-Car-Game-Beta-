@@ -37,7 +37,7 @@ Move right
 
 Clone the repository.
 
-git clone https://github.com/the-void-git/untitled-car-game.git
+git clone https://github.com/the-void-git/Untitled-Car-Game-Beta.git
 
 Open the project folder.
 
