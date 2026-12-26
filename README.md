@@ -39,9 +39,9 @@ Clone the repository.
 
 git clone https://github.com/the-void-git/Untitled-Car-Game-Beta-.git
 
-Open the project folder.
+Open releases.
 
-Follow the setup instructions for your game engine or runtime.
+Download the topmost file under 'Assets'.
 
 Start the game and enjoy!
 
